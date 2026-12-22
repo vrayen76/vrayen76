@@ -49,7 +49,7 @@ My home on the web, built twice: once as a bright Tunisian doorway, once as glas
 ## What I build with
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,threejs,vite,nodejs,postgres,vercel,githubactions,vitest,androidstudio&theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cthreejs%2Cvite%2Cnodejs%2Cpostgres%2Cvercel%2Cgithubactions%2Cvitest%2Candroidstudio&theme=dark">
   <img src="https://skillicons.dev/icons?i=react,ts,threejs,vite,nodejs,postgres,vercel,githubactions,vitest,androidstudio&theme=light" alt="React, TypeScript, Three.js, Vite, Node.js, Postgres, Vercel, GitHub Actions, Vitest and Android Studio">
 </picture>
 
